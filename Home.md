@@ -6,8 +6,8 @@ Please visit the [Talos Protocol Documentation](https://github.com/talosprotocol
 
 ## Quick Links
 
-- [Getting Started](https://github.com/talosprotocol/talos/blob/main/docs/getting-started/getting-started.md)
-- [Architecture](https://github.com/talosprotocol/talos/blob/main/docs/architecture/overview.md)
-- [Whitepaper](https://github.com/talosprotocol/talos/blob/main/docs/research/whitepaper.md)
-- [Roadmap](https://github.com/talosprotocol/talos/blob/main/docs/research/roadmap.md)
-- [Deployment Guide](https://github.com/talosprotocol/talos/blob/main/docs/guides/deployment.md)
+- [Getting Started](https://github.com/talosprotocol/talos-docs/blob/main/getting-started/getting-started.md)
+- [Architecture](https://github.com/talosprotocol/talos-docs/blob/main/architecture/overview.md)
+- [Whitepaper](https://github.com/talosprotocol/talos-docs/blob/main/research/whitepaper.md)
+- [Roadmap](https://github.com/talosprotocol/talos-docs/blob/main/research/roadmap.md)
+- [Deployment Guide](https://github.com/talosprotocol/talos-docs/blob/main/guides/deployment.md)
