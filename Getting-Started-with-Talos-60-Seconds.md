@@ -1,7 +1,7 @@
-`---`
-* `status: Implemented`
-* `audience: Everyone` \n
-`---`
+```
+status: Implemented
+audience: Everyone
+```
 
 # Talos in 60 Seconds
 
