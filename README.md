@@ -24,33 +24,33 @@ Welcome to the Talos Protocol documentation! This documentation is organized int
 
 New to Talos? Start with these guides:
 
-- **[Talos in 60 Seconds](getting-started/talos-60-seconds.md)** - Ultra-quick overview
-- **[Mental Model](getting-started/mental-model.md)** - Understand the core concepts
-- **[Quickstart Guide](getting-started/quickstart.md)** - Get up and running
-- **[Simple Guide](getting-started/simple-guide.md)** - Step-by-step tutorial
-- **[One-Command Demo](getting-started/one-command-demo.md)** - Try it now
+- **[Talos in 60 Seconds](getting-started-talos-60-seconds)** - Ultra-quick overview
+- **[Mental Model](getting-started-mental-model)** - Understand the core concepts
+- **[Quickstart Guide](getting-started-quickstart)** - Get up and running
+- **[Simple Guide](getting-started-simple-guide)** - Step-by-step tutorial
+- **[One-Command Demo](getting-started-one-command-demo)** - Try it now
 
 ## Guides
 
 Practical how-to guides for common tasks:
 
-- **[Deployment](guides/deployment.md)** - Production deployment guide
-- **[Development](guides/development.md)** - Local development setup
-- **[Production Hardening](guides/production-hardening.md)** - Production best practices
-- **[Hardening Guide](guides/hardening-guide.md)** - Security hardening
-- **[Runbook (Non-Technical)](guides/runbook-non-technical.md)** - Operations guide
-- **[Error Troubleshooting](guides/error-troubleshooting.md)** - Common issues
+- **[Deployment](guides-deployment)** - Production deployment guide
+- **[Development](guides-development)** - Local development setup
+- **[Production Hardening](guides-production-hardening)** - Production best practices
+- **[Hardening Guide](guides-hardening-guide)** - Security hardening
+- **[Runbook (Non-Technical)](guides-runbook-non-technical)** - Operations guide
+- **[Error Troubleshooting](guides-error-troubleshooting)** - Common issues
 
 ## Architecture
 
 System design and technical architecture:
 
-- **[Overview](architecture/overview.md)** - High-level architecture
-- **[Simplified View](architecture/simplified.md)** - Architecture for beginners
-- **[Infrastructure](architecture/infrastructure.md)** - Infrastructure design
-- **[Wire Format](architecture/wire-format.md)** - Protocol wire format
-- **[Protocol Guarantees](architecture/protocol-guarantees.md)** - What Talos guarantees
-- **[Threat Model](architecture/threat-model.md)** - Security threat model
+- **[Overview](architecture-overview)** - High-level architecture
+- **[Simplified View](architecture-simplified)** - Architecture for beginners
+- **[Infrastructure](architecture-infrastructure)** - Infrastructure design
+- **[Wire Format](architecture-wire-format)** - Protocol wire format
+- **[Protocol Guarantees](architecture-protocol-guarantees)** - What Talos guarantees
+- **[Threat Model](architecture-threat-model)** - Security threat model
 
 ## Features
 
@@ -58,85 +58,85 @@ Core features and capabilities:
 
 ### Identity & Authentication
 
-- [Agent Identity](features/identity/agent-identity.md)
-- [DIDs with DHT](features/identity/dids-dht.md)
-- [Key Management](features/identity/key-management.md)
+- [Agent Identity](features-identity-agent-identity)
+- [DIDs with DHT](features-identity-dids-dht)
+- [Key Management](features-identity-key-management)
 
 ### Authorization
 
-- [Access Control](features/authorization/access-control.md)
-- [Capability Authorization](features/authorization/capability-authorization.md)
-- [Agent Capabilities](features/authorization/agent-capabilities.md)
+- [Access Control](features-authorization-access-control)
+- [Capability Authorization](features-authorization-capability-authorization)
+- [Agent Capabilities](features-authorization-agent-capabilities)
 
 ### Messaging
 
-- [A2A Channels](features/messaging/a2a-channels.md)
-- [Double Ratchet](features/messaging/double-ratchet.md)
-- [Group Messaging](features/messaging/group-messaging.md)
-- [File Transfer](features/messaging/file-transfer.md)
+- [A2A Channels](features-messaging-a2a-channels)
+- [Double Ratchet](features-messaging-double-ratchet)
+- [Group Messaging](features-messaging-group-messaging)
+- [File Transfer](features-messaging-file-transfer)
 
 ### Observability
 
-- [Audit Scope](features/observability/audit-scope.md)
-- [Audit Use Cases](features/observability/audit-use-cases.md)
-- [Audit Explorer](features/observability/audit-explorer.md)
-- [Observability](features/observability/observability.md)
+- [Audit Scope](features-observability-audit-scope)
+- [Audit Use Cases](features-observability-audit-use-cases)
+- [Audit Explorer](features-observability-audit-explorer)
+- [Observability](features-observability-observability)
 
 ### Operations
 
-- [Adaptive Budgets](features/operations/adaptive-budgets.md)
-- [Secrets Rotation](features/operations/secrets-rotation.md)
-- [Multi-Region](features/operations/multi-region.md)
-- [Global Load Balancing](features/operations/global-load-balancing.md)
+- [Adaptive Budgets](features-operations-adaptive-budgets)
+- [Secrets Rotation](features-operations-secrets-rotation)
+- [Multi-Region](features-operations-multi-region)
+- [Global Load Balancing](features-operations-global-load-balancing)
 
 ### Integrations
 
-- [MCP Integration](features/integrations/mcp-integration.md)
-- [MCP Cookbook](features/integrations/mcp-cookbook.md)
-- [MCP Proof Flow](features/integrations/mcp-proof-flow.md)
-- [Framework Integrations](features/integrations/framework-integrations.md)
+- [MCP Integration](features-integrations-mcp-integration)
+- [MCP Cookbook](features-integrations-mcp-cookbook)
+- [MCP Proof Flow](features-integrations-mcp-proof-flow)
+- [Framework Integrations](features-integrations-framework-integrations)
 
 ## SDK
 
 Client libraries and integration guides:
 
-- **[Python SDK](sdk/python-sdk.md)** - Python client library
-- **[TypeScript SDK](sdk/typescript-sdk.md)** - TypeScript/JavaScript library
-- **[A2A SDK Guide](sdk/a2a-sdk-guide.md)** - Agent-to-Agent messaging guide
-- **[SDK Integration](sdk/sdk-integration.md)** - Integration guide
-- **[SDK Ergonomics](sdk/sdk-ergonomics.md)** - SDK design principles
-- **[Usage Examples](sdk/usage-examples.md)** - Code examples
-- **[Examples](sdk/examples.md)** - More examples
+- **[Python SDK](sdk-python-sdk)** - Python client library
+- **[TypeScript SDK](sdk-typescript-sdk)** - TypeScript/JavaScript library
+- **[A2A SDK Guide](sdk-a2a-sdk-guide)** - Agent-to-Agent messaging guide
+- **[SDK Integration](sdk-sdk-integration)** - Integration guide
+- **[SDK Ergonomics](sdk-sdk-ergonomics)** - SDK design principles
+- **[Usage Examples](sdk-usage-examples)** - Code examples
+- **[Examples](sdk-examples)** - More examples
 
 ## API
 
 API documentation and reference:
 
-- **[API Reference](api/api-reference.md)** - Complete API reference
-- **[Schemas](api/schemas.md)** - JSON schema documentation
+- **[API Reference](api-api-reference)** - Complete API reference
+- **[Schemas](api-schemas)** - JSON schema documentation
 
 ## Security
 
 Security documentation and best practices:
 
-- **[Cryptography](security/cryptography.md)** - Cryptographic primitives
-- **[Security Properties](security/security-properties.md)** - Security guarantees
-- **[Mathematical Proof](security/mathematical-proof.md)** - Formal security proof
-- **[Validation Engine](security/validation-engine.md)** - Input validation
-- **[Security Dashboard](security/security-dashboard.md)** - Security monitoring
+- **[Cryptography](security-cryptography)** - Cryptographic primitives
+- **[Security Properties](security-security-properties)** - Security guarantees
+- **[Mathematical Proof](security-mathematical-proof)** - Formal security proof
+- **[Validation Engine](security-validation-engine)** - Input validation
+- **[Security Dashboard](security-security-dashboard)** - Security monitoring
 
 ## Testing
 
 Testing guides and documentation:
 
-- **[Testing Guide](testing/testing.md)** - How to test Talos
-- **[Benchmarks](testing/benchmarks.md)** - Performance benchmarks
-- **[Test Manifests](testing/test-manifests.md)** - Test manifest format
-- **[Compatibility Matrix](testing/compatibility-matrix.md)** - Platform compatibility
+- **[Testing Guide](testing-testing)** - How to test Talos
+- **[Benchmarks](testing-benchmarks)** - Performance benchmarks
+- **[Test Manifests](testing-test-manifests)** - Test manifest format
+- **[Compatibility Matrix](testing-compatibility-matrix)** - Platform compatibility
 
 ## Network Protocols
 
-- [Talos Overlays](file:///Users/nileshchakraborty/workspace/talos/docs/protocols/overlays.md): Secure mesh networking protocol.
+- [Talos Overlays](file:---Users-nileshchakraborty-workspace-talos-docs-protocols-overlays): Secure mesh networking protocol.
 
 ## Configuration Reference
 
@@ -146,33 +146,33 @@ Testing guides and documentation:
 
 Reference material and comparisons:
 
-- **[Glossary](reference/glossary.md)** - Terms and definitions
-- **[Alternatives Comparison](reference/alternatives-comparison.md)** - How Talos compares
-- **[Failure Modes](reference/failure-modes.md)** - Known failure modes
-- **[Non-Goals](reference/non-goals.md)** - What Talos doesn't do
-- **[Decision Log](reference/decision-log.md)** - Design decisions
+- **[Glossary](reference-glossary)** - Terms and definitions
+- **[Alternatives Comparison](reference-alternatives-comparison)** - How Talos compares
+- **[Failure Modes](reference-failure-modes)** - Known failure modes
+- **[Non-Goals](reference-non-goals)** - What Talos doesn't do
+- **[Decision Log](reference-decision-log)** - Design decisions
 
 ## Research
 
 Research papers, roadmap, and future work:
 
-- **[Whitepaper](research/whitepaper.md)** - Technical whitepaper
-- **[Roadmap](research/roadmap.md)** - Product roadmap
-- **[Future Improvements](research/future-improvements.md)** - Planned features
-- **[Agents Research](research/agents.md)** - Agent research
-- **[MVP Design](research/mvp-design.md)** - MVP design document
-- **[Blockchain](research/blockchain.md)** - Blockchain integration research  
-- **[ICP](research/icp.md)** - Internet Computer Protocol
-- **[Light Client](research/light-client.md)** - Light client design
+- **[Whitepaper](research-whitepaper)** - Technical whitepaper
+- **[Roadmap](research-roadmap)** - Product roadmap
+- **[Future Improvements](research-future-improvements)** - Planned features
+- **[Agents Research](research-agents)** - Agent research
+- **[MVP Design](research-mvp-design)** - MVP design document
+- **[Blockchain](research-blockchain)** - Blockchain integration research  
+- **[ICP](research-icp)** - Internet Computer Protocol
+- **[Light Client](research-light-client)** - Light client design
 
 ## Business
 
 Go-to-market and enterprise documentation:
 
-- **[GTM Plan](business/gtm-plan.md)** - Go-to-market strategy
-- **[Why Talos Wins](business/why-talos-wins.md)** - Competitive advantages
-- **[Enterprise Performance](business/enterprise-performance.md)** - Enterprise capabilities
-- **[Agent Lifecycle](business/agent-lifecycle.md)** - Agent management
+- **[GTM Plan](business-gtm-plan)** - Go-to-market strategy
+- **[Why Talos Wins](business-why-talos-wins)** - Competitive advantages
+- **[Enterprise Performance](business-enterprise-performance)** - Enterprise capabilities
+- **[Agent Lifecycle](business-agent-lifecycle)** - Agent management
 
 ---
 
@@ -180,16 +180,16 @@ Go-to-market and enterprise documentation:
 
 Documentation templates for contributors:
 
-- [API Template](templates/api-template.md)
-- [Contributing Template](templates/contributing-template.md)
-- [README Template](templates/readme-template.md)
-- [README Checklist](templates/readme-checklist.md)
+- [API Template](templates-api-template)
+- [Contributing Template](templates-contributing-template)
+- [README Template](templates-readme-template)
+- [README Checklist](templates-readme-checklist)
 
 ---
 
 ## Contributing
 
-See our [contributing guidelines](templates/contributing-template.md) for how to contribute to this documentation.
+See our [contributing guidelines](templates-contributing-template) for how to contribute to this documentation.
 
 ## License
 

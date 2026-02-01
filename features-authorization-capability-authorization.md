@@ -167,7 +167,7 @@ Request 3: session_id only       → authorize_fast (<1ms)
 ...
 ```
 
-See [MCP Cookbook](../integrations/mcp-cookbook.md) for integration details.
+See [MCP Cookbook](..-integrations-mcp-cookbook) for integration details.
 
 ---
 
@@ -183,7 +183,7 @@ See [MCP Cookbook](../integrations/mcp-cookbook.md) for integration details.
 
 ## Related Pages
 
-- [Protocol Specification](../../PROTOCOL.md)
-- [MCP Cookbook](../integrations/mcp-cookbook.md)
-- [Threat Model](../../architecture/threat-model.md)
-- [Agent Capabilities](agent-capabilities.md)
+- [Protocol Specification](..-..-PROTOCOL)
+- [MCP Cookbook](..-integrations-mcp-cookbook)
+- [Threat Model](..-..-architecture-threat-model)
+- [Agent Capabilities](agent-capabilities)

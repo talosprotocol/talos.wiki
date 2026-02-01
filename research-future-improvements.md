@@ -195,7 +195,7 @@ Areas where community help is welcome:
 
 ## How to Contribute
 
-See [Development Guide](../guides/development.md) for setup instructions.
+See [Development Guide](..-guides-development) for setup instructions.
 
 1. Fork repository
 2. Create feature branch
@@ -218,6 +218,6 @@ See [Development Guide](../guides/development.md) for setup instructions.
 
 ## See Also
 
-- [Roadmap](roadmap.md) - Current development plan
-- [CHANGELOG](../../CHANGELOG.md) - Release history
-- [Architecture](../architecture/overview.md) - System design
+- [Roadmap](roadmap) - Current development plan
+- [CHANGELOG](..-..-CHANGELOG) - Release history
+- [Architecture](..-architecture-overview) - System design

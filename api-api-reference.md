@@ -2,7 +2,7 @@
 
 ## Core Modules
 
-> **Note**: JSON Schemas for all core models are available in [Schemas](schemas.md).
+> **Note**: JSON Schemas for all core models are available in [Schemas](schemas).
 
 ### `src.core.blockchain`
 

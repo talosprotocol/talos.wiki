@@ -163,6 +163,6 @@ Fails if p95 replication lag exceeds the threshold.
 
 ## Related
 
-- [Architecture](../../architecture/overview.md)
-- [Observability](../../features/observability/observability.md)
-- [Hardening Guide](../../guides/hardening-guide.md)
+- [Architecture](..-..-architecture-overview)
+- [Observability](..-..-features-observability-observability)
+- [Hardening Guide](..-..-guides-hardening-guide)

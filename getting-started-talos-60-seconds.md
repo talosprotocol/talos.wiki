@@ -97,4 +97,4 @@ async with TalosClient.create("my-agent") as client:
 
 ---
 
-**Next**: [Quickstart](quickstart.md) | [Mental Model](mental-model.md) | [Glossary](../reference/glossary.md)
+**Next**: [Quickstart](quickstart) | [Mental Model](mental-model) | [Glossary](..-reference-glossary)

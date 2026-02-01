@@ -157,7 +157,7 @@ await client.add_member(group_id, "alice-did")
 
 ## Related Pages
 
-- [Double Ratchet](double-ratchet.md) - Underlying encryption protocol
-- [Python SDK](../../sdk/python-sdk.md) - SDK documentation
-- [Benchmarks](../../testing/benchmarks.md) - Full performance data
-- [Architecture](../../architecture/overview.md) - System design
+- [Double Ratchet](double-ratchet) - Underlying encryption protocol
+- [Python SDK](..-..-sdk-python-sdk) - SDK documentation
+- [Benchmarks](..-..-testing-benchmarks) - Full performance data
+- [Architecture](..-..-architecture-overview) - System design

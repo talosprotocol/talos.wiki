@@ -7,7 +7,7 @@ audience: Developer, Compliance
 
 > **Problem**: Users need to understand audit applications.  
 > **Guarantee**: Concrete scenarios for audit usage.  
-> **Non-goal**: Implementation details—see [Audit Explorer](audit-explorer.md).
+> **Non-goal**: Implementation details—see [Audit Explorer](audit-explorer).
 
 ---
 
@@ -351,4 +351,4 @@ assert combined.consistent  # Both sides agree
 
 ---
 
-**See also**: [Audit Explorer](audit-explorer.md) | [Audit Scope](audit-scope.md) | [Protocol Guarantees](../../architecture/protocol-guarantees.md)
+**See also**: [Audit Explorer](audit-explorer) | [Audit Scope](audit-scope) | [Protocol Guarantees](..-..-architecture-protocol-guarantees)

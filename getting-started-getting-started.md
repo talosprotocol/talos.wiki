@@ -149,8 +149,8 @@ git submodule update --init --recursive
 
 ## Next Steps
 
-- [Development Workflow](../guides/development.md) – Makefiles, testing, scripts
-- [Architecture](../architecture/overview.md) – System design
-- [Testing](../testing/testing.md) – Test suite details
-- [Python SDK](../sdk/python-sdk.md) – Use the Python client
-- [TypeScript SDK](../sdk/typescript-sdk.md) – Use the TypeScript client
+- [Development Workflow](..-guides-development) – Makefiles, testing, scripts
+- [Architecture](..-architecture-overview) – System design
+- [Testing](..-testing-testing) – Test suite details
+- [Python SDK](..-sdk-python-sdk) – Use the Python client
+- [TypeScript SDK](..-sdk-typescript-sdk) – Use the TypeScript client

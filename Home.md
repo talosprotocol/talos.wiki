@@ -11,12 +11,12 @@
 
 | New to Talos? | Start with |
 | :--- | :--- |
-| **Clone & setup** | [Getting Started](getting-started/getting-started.md) |
-| **60-second overview** | [Talos in 60 Seconds](getting-started/talos-60-seconds.md) |
-| **Understand the model** | [Mental Model](getting-started/mental-model.md) |
-| **Hands-on in 10 min** | [Quickstart](getting-started/quickstart.md) |
-| **Learn the terms** | [Glossary](reference/glossary.md) |
-| **The Whitepaper** | [Whitepaper](research/whitepaper.md) |
+| **Clone & setup** | [Getting Started](getting-started-getting-started) |
+| **60-second overview** | [Talos in 60 Seconds](getting-started-talos-60-seconds) |
+| **Understand the model** | [Mental Model](getting-started-mental-model) |
+| **Hands-on in 10 min** | [Quickstart](getting-started-quickstart) |
+| **Learn the terms** | [Glossary](reference-glossary) |
+| **The Whitepaper** | [Whitepaper](research-whitepaper) |
 
 ---
 
@@ -56,7 +56,7 @@ AI agents lack a trustable way to:
 - **Prove** what they did, to whom, and when
 - **Authorize** actions across organizational boundaries
 
-**Talos solves this.** See [Why Talos Wins](business/why-talos-wins.md) and [Alternatives Comparison](reference/alternatives-comparison.md).
+**Talos solves this.** See [Why Talos Wins](business-why-talos-wins) and [Alternatives Comparison](reference-alternatives-comparison).
 
 ---
 
@@ -64,18 +64,18 @@ AI agents lack a trustable way to:
 
 | Feature                | Description                                  | Page                                     |
 | :--- | :--- | :--- |
-| 📜 **Contract-Driven** | Single Source of Truth for schemas & vectors | [Architecture](architecture/overview.md)             |
-| 🦀 **Rust Kernel**     | High-performance crypto & validation         | [Architecture](architecture/overview.md)             |
-| 🔐 **Double Ratchet**  | Per-message forward secrecy                  | [Double Ratchet](features/messaging/double-ratchet.md)         |
-| 🔒 **Capabilities**    | Scoped, expiring authorization               | [Agent Capabilities](features/authorization/agent-capabilities.md) |
-| 📊 **Audit Dashboard** | Next.js UI for proof visualization           | [Audit Explorer](features/observability/audit-explorer.md)           |
-| 🔗 **MCP Connector**   | Zero-code bridge to MCP servers              | [MCP Cookbook](features/integrations/mcp-cookbook.md)                |
-| 🆔 **Agent Identity**  | Cryptographic DIDs                           | [DIDs & DHT](features/identity/dids-dht.md)                          |
-| 💬 **A2A Messaging**   | Secure agent-to-agent encrypted channels     | [A2A Channels](features/messaging/a2a-channels.md)                   |
-| 🌎 **Multi-Region**    | Read/write splitting & circuit breaking      | [Multi-Region](features/operations/multi-region.md)                  |
-| 🔑 **Rotation**        | Zero-downtime automated secret rotation      | [Secrets Rotation](features/operations/secrets-rotation.md)          |
-| ⚖️ **GSLB**            | Global load balancing & geo-routing          | [Global Load Balancing](features/operations/global-load-balancing.md)|
-| 💸 **Budgets**         | Atomic cost enforcement for agents           | [Adaptive Budgets](features/operations/adaptive-budgets.md)          |
+| 📜 **Contract-Driven** | Single Source of Truth for schemas & vectors | [Architecture](architecture-overview)             |
+| 🦀 **Rust Kernel**     | High-performance crypto & validation         | [Architecture](architecture-overview)             |
+| 🔐 **Double Ratchet**  | Per-message forward secrecy                  | [Double Ratchet](features-messaging-double-ratchet)         |
+| 🔒 **Capabilities**    | Scoped, expiring authorization               | [Agent Capabilities](features-authorization-agent-capabilities) |
+| 📊 **Audit Dashboard** | Next.js UI for proof visualization           | [Audit Explorer](features-observability-audit-explorer)           |
+| 🔗 **MCP Connector**   | Zero-code bridge to MCP servers              | [MCP Cookbook](features-integrations-mcp-cookbook)                |
+| 🆔 **Agent Identity**  | Cryptographic DIDs                           | [DIDs & DHT](features-identity-dids-dht)                          |
+| 💬 **A2A Messaging**   | Secure agent-to-agent encrypted channels     | [A2A Channels](features-messaging-a2a-channels)                   |
+| 🌎 **Multi-Region**    | Read/write splitting & circuit breaking      | [Multi-Region](features-operations-multi-region)                  |
+| 🔑 **Rotation**        | Zero-downtime automated secret rotation      | [Secrets Rotation](features-operations-secrets-rotation)          |
+| ⚖️ **GSLB**            | Global load balancing & geo-routing          | [Global Load Balancing](features-operations-global-load-balancing)|
+| 💸 **Budgets**         | Atomic cost enforcement for agents           | [Adaptive Budgets](features-operations-adaptive-budgets)          |
 
 ---
 
@@ -85,35 +85,35 @@ AI agents lack a trustable way to:
 
 | Goal                 | Page                               |
 | :--- | :--- |
-| Clone & build        | [Getting Started](getting-started/getting-started.md) |
-| Python SDK           | [Python SDK](sdk/python-sdk.md)           |
-| TypeScript SDK       | [TypeScript SDK](sdk/typescript-sdk.md)   |
-| MCP tools            | [MCP Cookbook](features/integrations/mcp-cookbook.md)       |
-| Development workflow | [Development](guides/development.md)         |
+| Clone & build        | [Getting Started](getting-started-getting-started) |
+| Python SDK           | [Python SDK](sdk-python-sdk)           |
+| TypeScript SDK       | [TypeScript SDK](sdk-typescript-sdk)   |
+| MCP tools            | [MCP Cookbook](features-integrations-mcp-cookbook)       |
+| Development workflow | [Development](guides-development)         |
 
 ### 🔒 Security Reviewers
 
 | Goal         | Page                                       |
 | :--- | :--- |
-| Threat model | [Threat Model](architecture/threat-model.md)               |
-| Guarantees   | [Security Properties](security/cryptography.md) |
-| Cryptography | [Cryptography](security/cryptography.md)               |
-| Non-goals    | [Non-Goals](reference/non-goals.md)                     |
+| Threat model | [Threat Model](architecture-threat-model)               |
+| Guarantees   | [Security Properties](security-cryptography) |
+| Cryptography | [Cryptography](security-cryptography)               |
+| Non-goals    | [Non-Goals](reference-non-goals)                     |
 
 ### 🏢 Operators
 
 | Goal             | Page                               |
 | :--- | :--- |
-| Production setup | [Hardening Guide](guides/hardening-guide.md) |
-| Monitoring       | [Observability](features/observability/observability.md)     |
-| Testing          | [Testing](testing/testing.md)                 |
-| Performance      | [Benchmarks](testing/benchmarks.md)           |
+| Production setup | [Hardening Guide](guides-hardening-guide) |
+| Monitoring       | [Observability](features-observability-observability)     |
+| Testing          | [Testing](testing-testing)                 |
+| Performance      | [Benchmarks](testing-benchmarks)           |
 
 ---
 
 ## Contributing
 
-See [Development](guides/development.md) for the development workflow, Makefiles, and testing infrastructure.
+See [Development](guides-development) for the development workflow, Makefiles, and testing infrastructure.
 
 ```bash
 # Quick setup

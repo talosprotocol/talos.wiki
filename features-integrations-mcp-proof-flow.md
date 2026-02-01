@@ -4,7 +4,7 @@
 
 > **The Complete Flow from Agent Action to Verifiable Evidence**
 
-This page stitches together [Agent Capabilities](../authorization/agent-capabilities.md), [MCP Integration](mcp-integration.md), and [Audit Explorer](../observability/audit-explorer.md) into one end-to-end proof flow.
+This page stitches together [Agent Capabilities](..-authorization-agent-capabilities), [MCP Integration](mcp-integration), and [Audit Explorer](..-observability-audit-explorer) into one end-to-end proof flow.
 
 ---
 
@@ -276,7 +276,7 @@ The audit chain provides a tamper-evident log that can be reconstructed and veri
 
 ## See Also
 
-- [Agent Capabilities](../authorization/agent-capabilities.md) - Authorization model
-- [Audit Explorer](../observability/audit-explorer.md) - CLI commands for querying
-- [MCP Integration](mcp-integration.md) - Transport architecture
-- [Security Properties](../../security/cryptography.md) - Formal guarantees
+- [Agent Capabilities](..-authorization-agent-capabilities) - Authorization model
+- [Audit Explorer](..-observability-audit-explorer) - CLI commands for querying
+- [MCP Integration](mcp-integration) - Transport architecture
+- [Security Properties](..-..-security-cryptography) - Formal guarantees

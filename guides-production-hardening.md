@@ -394,7 +394,7 @@ DATABASE_READ_URL=postgresql://user:pass@db-replica:5432/talos
 
 ## 8. See Also
 
-- [A2A Channels](../features/messaging/a2a-channels.md) - Agent-to-Agent communication (Phase 10)
-- [Deployment Guide](deployment.md) - Full deployment instructions
-- [Architecture](../architecture/overview.md) - System architecture overview
-- [API Reference](../api/api-reference.md) - Complete API documentation
+- [A2A Channels](..-features-messaging-a2a-channels) - Agent-to-Agent communication (Phase 10)
+- [Deployment Guide](deployment) - Full deployment instructions
+- [Architecture](..-architecture-overview) - System architecture overview
+- [API Reference](..-api-api-reference) - Complete API documentation

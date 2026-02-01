@@ -298,4 +298,4 @@ block_hash = SHA256(
 
 ---
 
-**See also**: [Schemas](../api/schemas.md) | [Cryptography](../security/cryptography.md) | [API Reference](../api/api-reference.md)
+**See also**: [Schemas](..-api-schemas) | [Cryptography](..-security-cryptography) | [API Reference](..-api-api-reference)

@@ -272,4 +272,4 @@ We welcome community integrations:
 
 ---
 
-**See also**: [MCP Cookbook](mcp-cookbook.md) | [Python SDK](../../sdk/python-sdk.md) | [MCP Integration](mcp-integration.md)
+**See also**: [MCP Cookbook](mcp-cookbook) | [Python SDK](..-..-sdk-python-sdk) | [MCP Integration](mcp-integration)

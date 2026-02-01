@@ -7,7 +7,7 @@ audience: Developer
 
 > **Problem**: SDK should be pleasant to use.  
 > **Guarantee**: Best practices and common patterns.  
-> **Non-goal**: API reference—see [Python SDK](python-sdk.md).
+> **Non-goal**: API reference—see [Python SDK](python-sdk).
 
 ---
 
@@ -335,4 +335,4 @@ async def test_handler():
 
 ---
 
-**See also**: [Python SDK](python-sdk.md) | [API Reference](../api/api-reference.md) | [Error Troubleshooting](../guides/error-troubleshooting.md)
+**See also**: [Python SDK](python-sdk) | [API Reference](..-api-api-reference) | [Error Troubleshooting](..-guides-error-troubleshooting)

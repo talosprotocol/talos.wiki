@@ -224,6 +224,6 @@ Bucket 255: Nodes at distance 2^255 - 2^256
 
 ## See Also
 
-- [Python SDK](../../sdk/python-sdk.md) - High-level client
-- [Cryptography](../../security/cryptography.md) - Key generation
-- [Architecture](../../architecture/overview.md) - System design
+- [Python SDK](..-..-sdk-python-sdk) - High-level client
+- [Cryptography](..-..-security-cryptography) - Key generation
+- [Architecture](..-..-architecture-overview) - System design
