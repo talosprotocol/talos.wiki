@@ -1,6 +1,9 @@
-### [[Home]]
+## 🛡️ Talos Protocol
+> **v5.15** | Phase 15
 
-### Getting Started
+### 🏛️ [[Home]]
+
+### 🚀 Get Started
 - [[Getting Started|getting-started-getting-started]]
 - [[Mental Model|getting-started-mental-model]]
 - [[One Command Demo|getting-started-one-command-demo]]
@@ -8,7 +11,7 @@
 - [[Simple Guide|getting-started-simple-guide]]
 - [[Talos 60 Seconds|getting-started-talos-60-seconds]]
 
-### Architecture
+### 🏛️ Architecture
 - [[Infrastructure|architecture-infrastructure]]
 - [[Overview|architecture-overview]]
 - [[Protocol Guarantees|architecture-protocol-guarantees]]
@@ -16,7 +19,7 @@
 - [[Threat Model|architecture-threat-model]]
 - [[Wire Format|architecture-wire-format]]
 
-### Features
+### ✨ Core Features
 - [[Authorization Access Control|features-authorization-access-control]]
 - [[Authorization Agent Capabilities|features-authorization-agent-capabilities]]
 - [[Authorization Capability Authorization|features-authorization-capability-authorization]]
@@ -40,7 +43,7 @@
 - [[Operations Multi Region|features-operations-multi-region]]
 - [[Operations Secrets Rotation|features-operations-secrets-rotation]]
 
-### SDKs
+### 🛠️ SDKs
 - [[A2A Guide|sdk-a2a-sdk-guide]]
 - [[Examples|sdk-examples]]
 - [[Python Sdk|sdk-python-sdk]]
@@ -49,7 +52,7 @@
 - [[Typescript Sdk|sdk-typescript-sdk]]
 - [[Usage Examples|sdk-usage-examples]]
 
-### Guides
+### 📖 Guides
 - [[Deployment|guides-deployment]]
 - [[Development|guides-development]]
 - [[Error Troubleshooting|guides-error-troubleshooting]]
@@ -57,7 +60,7 @@
 - [[Production Hardening|guides-production-hardening]]
 - [[Runbook Non Technical|guides-runbook-non-technical]]
 
-### Security
+### 🔒 Security
 - [[Cryptography|security-cryptography]]
 - [[Mathematical Proof|security-mathematical-proof]]
 - [[Mathematical Proof Wiki|security-mathematical-security-proof-wiki]]
@@ -65,26 +68,13 @@
 - [[Properties|security-security-properties]]
 - [[Validation Engine|security-validation-engine]]
 
-### Reference
-- [[Alternatives Comparison|reference-alternatives-comparison]]
-- [[Decision Log|reference-decision-log]]
-- [[Failure Modes|reference-failure-modes]]
-- [[Glossary|reference-glossary]]
-- [[Non Goals|reference-non-goals]]
-
-### Business
-- [[Agent Lifecycle|business-agent-lifecycle]]
-- [[Enterprise Performance|business-enterprise-performance]]
-- [[Gtm Plan|business-gtm-plan]]
-- [[Why Talos Wins|business-why-talos-wins]]
-
-### Testing
+### 📊 Testing & Health
 - [[Benchmarks|testing-benchmarks]]
 - [[Compatibility Matrix|testing-compatibility-matrix]]
 - [[Test Manifests|testing-test-manifests]]
 - [[Testing|testing-testing]]
 
-### Research
+### 📍 Roadmap & Research
 - [[Agents|research-agents]]
 - [[Blockchain|research-blockchain]]
 - [[Future Improvements|research-future-improvements]]
@@ -94,7 +84,20 @@
 - [[Roadmap|research-roadmap]]
 - [[Whitepaper|research-whitepaper]]
 
-### Templates
+### 📚 Reference
+- [[Alternatives Comparison|reference-alternatives-comparison]]
+- [[Decision Log|reference-decision-log]]
+- [[Failure Modes|reference-failure-modes]]
+- [[Glossary|reference-glossary]]
+- [[Non Goals|reference-non-goals]]
+
+### 💼 Business
+- [[Agent Lifecycle|business-agent-lifecycle]]
+- [[Enterprise Performance|business-enterprise-performance]]
+- [[Gtm Plan|business-gtm-plan]]
+- [[Why Talos Wins|business-why-talos-wins]]
+
+### 🎨 Templates
 - [[Api Template|templates-api-template]]
 - [[Contributing Template|templates-contributing-template]]
 - [[Readme Checklist|templates-readme-checklist]]
