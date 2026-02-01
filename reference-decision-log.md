@@ -320,4 +320,4 @@ Each entry follows:
 
 ---
 
-**See also**: [Architecture](..-architecture-overview) | [Cryptography](..-security-cryptography) | [Future Improvements](..-research-future-improvements)
+**See also**: [Architecture](architecture-overview) | [Cryptography](security-cryptography) | [Future Improvements](research-future-improvements)

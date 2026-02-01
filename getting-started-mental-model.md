@@ -128,4 +128,4 @@ This is the foundation of **privacy-preserving accountability**.
 
 ---
 
-**Next**: [Glossary](..-reference-glossary) | [Protocol Guarantees](..-architecture-protocol-guarantees) | [Agent Capabilities](..-features-authorization-agent-capabilities)
+**Next**: [Glossary](reference-glossary) | [Protocol Guarantees](architecture-protocol-guarantees) | [Agent Capabilities](features-authorization-agent-capabilities)

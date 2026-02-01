@@ -209,4 +209,4 @@ await asyncio.gather(*[
 
 ---
 
-**See also**: [Double Ratchet](double-ratchet) | [Future Improvements](..-..-research-future-improvements) | [Security Properties](..-..-security-cryptography)
+**See also**: [Double Ratchet](double-ratchet) | [Future Improvements](research-future-improvements) | [Security Properties](security-cryptography)

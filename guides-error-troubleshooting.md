@@ -415,4 +415,4 @@ talos diagnose --export /tmp/debug.tar.gz
 
 ---
 
-**See also**: [Python SDK](..-sdk-python-sdk) | [Observability](..-features-observability-observability) | [Failure Modes](..-reference-failure-modes)
+**See also**: [Python SDK](sdk-python-sdk) | [Observability](features-observability-observability) | [Failure Modes](reference-failure-modes)

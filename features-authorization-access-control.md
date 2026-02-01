@@ -215,6 +215,6 @@ class ACLCheckResult:
 
 ## See Also
 
-- [MCP Integration](..-..-features-integrations-mcp-integration) - Overview of MCP tunneling
-- [Cryptography Guide](..-..-security-cryptography) - How peers are authenticated
-- [Validation Engine](..-..-security-validation-engine) - Block-level security
+- [MCP Integration](features-integrations-mcp-integration) - Overview of MCP tunneling
+- [Cryptography Guide](security-cryptography) - How peers are authenticated
+- [Validation Engine](security-validation-engine) - Block-level security

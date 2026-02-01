@@ -489,7 +489,7 @@ class A2ASessionClient:
 
 ## 8. See Also
 
-- [A2A Channels](..-features-messaging-a2a-channels) - Protocol specification
-- [Production Hardening](..-guides-production-hardening) - Phase 11 features
-- [Double Ratchet](..-features-messaging-double-ratchet) - Cryptographic details
-- [API Reference](..-api-api-reference) - Complete API documentation
+- [A2A Channels](features-messaging-a2a-channels) - Protocol specification
+- [Production Hardening](guides-production-hardening) - Phase 11 features
+- [Double Ratchet](features-messaging-double-ratchet) - Cryptographic details
+- [API Reference](api-api-reference) - Complete API documentation

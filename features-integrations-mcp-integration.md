@@ -127,4 +127,4 @@ make stop       # Stop service
 
 - [MCP Cookbook](mcp-cookbook) - Recipes and examples
 - [MCP Proof Flow](mcp-proof-flow) - Audit proof verification
-- [Gateway API](..-..-api-api-reference) - Full API reference
+- [Gateway API](api-api-reference) - Full API reference

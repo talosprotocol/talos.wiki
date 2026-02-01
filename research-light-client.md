@@ -211,5 +211,5 @@ stats = light.get_stats()
 ## See Also
 
 - [Blockchain Design](blockchain) - Full node implementation
-- [Validation Engine](..-security-validation-engine) - Block validation
-- [Python SDK](..-sdk-python-sdk) - High-level API
+- [Validation Engine](security-validation-engine) - Block validation
+- [Python SDK](sdk-python-sdk) - High-level API

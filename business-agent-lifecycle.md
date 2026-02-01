@@ -7,7 +7,7 @@ audience: Developer, Operator
 
 > **Problem**: Agents have complex lifecycles beyond creation.  
 > **Guarantee**: Clear guidance for provisioning, rotation, recovery, revocation.  
-> **Non-goal**: Implementation code—see [Python SDK](..-sdk-python-sdk).
+> **Non-goal**: Implementation code—see [Python SDK](sdk-python-sdk).
 
 ---
 
@@ -408,4 +408,4 @@ talos recover --backup /path/to/backup.enc
 
 ---
 
-**See also**: [Agent Capabilities](..-features-authorization-agent-capabilities) | [Key Management](..-features-identity-key-management) | [Hardening Guide](..-guides-hardening-guide)
+**See also**: [Agent Capabilities](features-authorization-agent-capabilities) | [Key Management](features-identity-key-management) | [Hardening Guide](guides-hardening-guide)

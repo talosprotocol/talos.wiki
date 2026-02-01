@@ -237,4 +237,4 @@ audience: Business
 
 ---
 
-**See also**: [ICP](..-research-icp) | [Why Talos Wins](why-talos-wins) | [Future Improvements](..-research-future-improvements)
+**See also**: [ICP](research-icp) | [Why Talos Wins](why-talos-wins) | [Future Improvements](research-future-improvements)

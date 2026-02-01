@@ -335,4 +335,4 @@ async def test_handler():
 
 ---
 
-**See also**: [Python SDK](python-sdk) | [API Reference](..-api-api-reference) | [Error Troubleshooting](..-guides-error-troubleshooting)
+**See also**: [Python SDK](python-sdk) | [API Reference](api-api-reference) | [Error Troubleshooting](guides-error-troubleshooting)

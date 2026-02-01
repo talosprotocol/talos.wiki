@@ -383,4 +383,4 @@ talos capabilities verify cap_7f3k2m4n
 
 ---
 
-**See also**: [Agent Lifecycle](..-..-business-agent-lifecycle) | [Access Control](access-control) | [MCP Cookbook](..-integrations-mcp-cookbook)
+**See also**: [Agent Lifecycle](business-agent-lifecycle) | [Access Control](access-control) | [MCP Cookbook](integrations-mcp-cookbook)

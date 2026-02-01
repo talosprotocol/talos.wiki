@@ -7,7 +7,7 @@ audience: Operator
 
 > **Problem**: Production deployments need security hardening.  
 > **Guarantee**: Checklist of security configurations.  
-> **Non-goal**: Threat elimination—see [Threat Model](..-architecture-threat-model).
+> **Non-goal**: Threat elimination—see [Threat Model](architecture-threat-model).
 
 ---
 
@@ -392,4 +392,4 @@ client = await TalosClient.create(
 
 ---
 
-**See also**: [Threat Model](..-architecture-threat-model) | [Agent Lifecycle](..-business-agent-lifecycle) | [Infrastructure](..-architecture-infrastructure)
+**See also**: [Threat Model](architecture-threat-model) | [Agent Lifecycle](business-agent-lifecycle) | [Infrastructure](architecture-infrastructure)

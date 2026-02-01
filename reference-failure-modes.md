@@ -7,7 +7,7 @@ audience: Operator
 
 > **Problem**: Operators need to understand how Talos fails.  
 > **Guarantee**: Documented failure scenarios and behaviors.  
-> **Non-goal**: Prevention—see [Hardening Guide](..-guides-hardening-guide).
+> **Non-goal**: Prevention—see [Hardening Guide](guides-hardening-guide).
 
 ---
 
@@ -409,4 +409,4 @@ groups:
 
 ---
 
-**See also**: [Hardening Guide](..-guides-hardening-guide) | [Observability](..-features-observability-observability) | [Troubleshooting](..-guides-error-troubleshooting)
+**See also**: [Hardening Guide](guides-hardening-guide) | [Observability](features-observability-observability) | [Troubleshooting](guides-error-troubleshooting)

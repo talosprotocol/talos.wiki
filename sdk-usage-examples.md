@@ -363,7 +363,7 @@ def secure_tool(peer_id: str, tool: str, args: dict):
 
 ## See Also
 
-- [Getting Started](..-getting-started-getting-started)
+- [Getting Started](getting-started-getting-started)
 - [Python SDK](python-sdk)
-- [API Reference](..-api-api-reference)
-- [Development Guide](..-guides-development)
+- [API Reference](api-api-reference)
+- [Development Guide](guides-development)

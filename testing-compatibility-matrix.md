@@ -235,4 +235,4 @@ ufw allow 8766/tcp
 
 ---
 
-**See also**: [Getting Started](..-getting-started-getting-started) | [Infrastructure](..-architecture-infrastructure) | [Testing](testing)
+**See also**: [Getting Started](getting-started-getting-started) | [Infrastructure](architecture-infrastructure) | [Testing](testing)

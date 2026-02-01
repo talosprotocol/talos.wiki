@@ -15,7 +15,7 @@ audience: Everyone
 
 ### ACL (Access Control List)
 
-A set of rules specifying which peers can access which resources. In Talos, ACLs are fine-grained and cryptographically enforced. See [Access Control](..-features-authorization-access-control).
+A set of rules specifying which peers can access which resources. In Talos, ACLs are fine-grained and cryptographically enforced. See [Access Control](features-authorization-access-control).
 
 ### Agent
 
@@ -34,7 +34,7 @@ A signed statement by one identity about another. Used for trust and reputation 
 
 ### Audit Log
 
-An append-only record of significant events (messages, capability grants, sessions). Merkle-proofed and optionally blockchain-anchored. See [Audit Explorer](..-features-observability-audit-explorer).
+An append-only record of significant events (messages, capability grants, sessions). Merkle-proofed and optionally blockchain-anchored. See [Audit Explorer](features-observability-audit-explorer).
 
 ---
 
@@ -49,7 +49,7 @@ A token that authorizes a specific action, constrained by:
 - **Constraints**: Rate limits, parameters
 - **Delegation**: Whether it can be passed on
 
-See [Agent Capabilities](..-features-authorization-agent-capabilities).
+See [Agent Capabilities](features-authorization-agent-capabilities).
 
 ---
 
@@ -61,7 +61,7 @@ The act of passing a capability from one agent to another, potentially with redu
 
 ### DID (Decentralized Identifier)
 
-A W3C standard for self-sovereign identifiers. In Talos, DIDs can be anchored on-chain. Format: `did:talos:<unique-id>`. See [DIDs & DHT](..-features-identity-dids-dht).
+A W3C standard for self-sovereign identifiers. In Talos, DIDs can be anchored on-chain. Format: `did:talos:<unique-id>`. See [DIDs & DHT](features-identity-dids-dht).
 
 ### DHT (Distributed Hash Table)
 
@@ -69,7 +69,7 @@ A peer-to-peer data structure for decentralized lookup. Talos uses Kademlia-styl
 
 ### Double Ratchet
 
-The Signal protocol's key derivation algorithm providing forward secrecy. Every message uses a new key; old keys are deleted. See [Double Ratchet](..-features-messaging-double-ratchet).
+The Signal protocol's key derivation algorithm providing forward secrecy. Every message uses a new key; old keys are deleted. See [Double Ratchet](features-messaging-double-ratchet).
 
 ---
 
@@ -115,7 +115,7 @@ A cryptographic proof that a piece of data exists in a Merkle tree. Used for aud
 
 ### MCP (Model Context Protocol)
 
-Anthropic's protocol for LLM-tool communication. Talos secures MCP through encrypted tunneling. See [MCP Integration](..-features-integrations-mcp-integration).
+Anthropic's protocol for LLM-tool communication. Talos secures MCP through encrypted tunneling. See [MCP Integration](features-integrations-mcp-integration).
 
 ---
 
@@ -171,7 +171,7 @@ An encrypted communication channel between two agents, established via prekey bu
 
 ### SPV (Simplified Payment Verification)
 
-Light client verification using Merkle proofs instead of full chain validation. See [Light Client](..-research-light-client).
+Light client verification using Merkle proofs instead of full chain validation. See [Light Client](research-light-client).
 
 ---
 
@@ -187,8 +187,8 @@ An on-chain commitment (identity hash, capability hash, audit root) that provide
 
 ### Validation
 
-Verification that a block, message, or proof meets protocol rules. Talos uses 5-layer validation. See [Validation Engine](..-security-validation-engine).
+Verification that a block, message, or proof meets protocol rules. Talos uses 5-layer validation. See [Validation Engine](security-validation-engine).
 
 ---
 
-**See also**: [Mental Model](..-getting-started-mental-model) | [Protocol Guarantees](..-architecture-protocol-guarantees)
+**See also**: [Mental Model](getting-started-mental-model) | [Protocol Guarantees](architecture-protocol-guarantees)

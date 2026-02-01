@@ -274,6 +274,6 @@ class Session:
 
 ## See Also
 
-- [Cryptography Guide](..-..-security-cryptography) - Underlying primitives
-- [Access Control](..-..-features-authorization-access-control) - Permission management
-- [Mathematical Security Proof](..-..-security-mathematical-proof) - Formal guarantees
+- [Cryptography Guide](security-cryptography) - Underlying primitives
+- [Access Control](features-authorization-access-control) - Permission management
+- [Mathematical Security Proof](security-mathematical-proof) - Formal guarantees

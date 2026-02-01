@@ -386,4 +386,4 @@ await provider.revoke_capability(
 
 ---
 
-**See also**: [MCP Integration](mcp-integration) | [Agent Capabilities](..-authorization-agent-capabilities) | [Audit Explorer](..-observability-audit-explorer)
+**See also**: [MCP Integration](mcp-integration) | [Agent Capabilities](authorization-agent-capabilities) | [Audit Explorer](observability-audit-explorer)

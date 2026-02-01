@@ -146,5 +146,5 @@ podAnnotations:
 
 ## See Also
 
-- [Getting Started](..-getting-started-getting-started)
-- [Development](..-guides-development)
+- [Getting Started](getting-started-getting-started)
+- [Development](guides-development)

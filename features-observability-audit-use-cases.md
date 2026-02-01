@@ -351,4 +351,4 @@ assert combined.consistent  # Both sides agree
 
 ---
 
-**See also**: [Audit Explorer](audit-explorer) | [Audit Scope](audit-scope) | [Protocol Guarantees](..-..-architecture-protocol-guarantees)
+**See also**: [Audit Explorer](audit-explorer) | [Audit Scope](audit-scope) | [Protocol Guarantees](architecture-protocol-guarantees)

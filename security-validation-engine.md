@@ -202,6 +202,6 @@ talos_signature_verify_rate 7917.5
 
 ## See Also
 
-- [Blockchain Design](..-research-blockchain) - Core blockchain architecture
+- [Blockchain Design](research-blockchain) - Core blockchain architecture
 - [Cryptography Guide](cryptography) - Cryptographic primitives
 - [Mathematical Security Proof](mathematical-proof) - Formal security proofs

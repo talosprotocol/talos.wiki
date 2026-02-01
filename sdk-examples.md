@@ -193,9 +193,9 @@ pytest tests/test_gateway.py -v         # Gateway tests
 
 ## See Also
 
-- [Capability Authorization](..-features-authorization-capability-authorization)
-- [Testing](..-testing-testing)
-- [RUNBOOK](..-..-RUNBOOK)
+- [Capability Authorization](features-authorization-capability-authorization)
+- [Testing](testing-testing)
+- [RUNBOOK](RUNBOOK)
 
 ---
 

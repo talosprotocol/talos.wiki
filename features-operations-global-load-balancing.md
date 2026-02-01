@@ -43,4 +43,4 @@ uv run pytest tests/test_gslb.py
 ## Related
 
 - [Multi-Region Architecture](multi-region)
-- [Observability](..-observability-observability)
+- [Observability](observability-observability)

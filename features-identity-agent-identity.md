@@ -253,7 +253,7 @@ Identity key material is stored locally:
 
 ## See Also
 
-- [Agent Capabilities](..-authorization-agent-capabilities) - What actions are authorized
-- [Agent Lifecycle](..-..-business-agent-lifecycle) - Provisioning and rotation
+- [Agent Capabilities](authorization-agent-capabilities) - What actions are authorized
+- [Agent Lifecycle](business-agent-lifecycle) - Provisioning and rotation
 - [DIDs & DHT](dids-dht) - Decentralized identity resolution
 - [Key Management](key-management) - Operational key handling

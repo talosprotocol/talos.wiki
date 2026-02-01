@@ -355,4 +355,4 @@ talos audit export \
 
 ---
 
-**See also**: [Audit Scope](audit-scope) | [Audit Use Cases](audit-use-cases) | [Validation Engine](..-..-security-validation-engine)
+**See also**: [Audit Scope](audit-scope) | [Audit Use Cases](audit-use-cases) | [Validation Engine](security-validation-engine)

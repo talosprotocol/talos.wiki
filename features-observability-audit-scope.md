@@ -221,4 +221,4 @@ The following is anchored on-chain:
 
 ---
 
-**See also**: [Audit Explorer](audit-explorer) | [Security Properties](..-..-security-cryptography) | [Protocol Guarantees](..-..-architecture-protocol-guarantees)
+**See also**: [Audit Explorer](audit-explorer) | [Security Properties](security-cryptography) | [Protocol Guarantees](architecture-protocol-guarantees)

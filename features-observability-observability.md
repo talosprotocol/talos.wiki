@@ -383,4 +383,4 @@ talos diagnose --export /tmp/talos-diag.tar.gz
 
 ---
 
-**See also**: [Hardening Guide](..-..-guides-hardening-guide) | [Failure Modes](..-..-reference-failure-modes) | [Infrastructure](..-..-architecture-infrastructure)
+**See also**: [Hardening Guide](guides-hardening-guide) | [Failure Modes](reference-failure-modes) | [Infrastructure](architecture-infrastructure)

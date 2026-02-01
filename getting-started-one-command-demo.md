@@ -137,9 +137,9 @@ asyncio.run(demo())
 ## Next Steps
 
 - [Quickstart](quickstart) - Build your first Talos agent
-- [SDK Ergonomics](..-sdk-sdk-ergonomics) - Learn the API patterns
-- [Audit Explorer](..-features-observability-audit-explorer) - Inspect proofs in detail
+- [SDK Ergonomics](sdk-sdk-ergonomics) - Learn the API patterns
+- [Audit Explorer](features-observability-audit-explorer) - Inspect proofs in detail
 
 ---
 
-> ⚠️ **Demo only**. For production, see [Hardening Guide](..-guides-hardening-guide).
+> ⚠️ **Demo only**. For production, see [Hardening Guide](guides-hardening-guide).

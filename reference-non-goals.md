@@ -101,7 +101,7 @@ Talos **does not** protect against:
 - Talos assumes agent endpoints are trusted
 - Key management is the agent operator's responsibility
 
-**See**: [Hardening Guide](..-guides-hardening-guide) for mitigations.
+**See**: [Hardening Guide](guides-hardening-guide) for mitigations.
 
 ---
 
@@ -217,4 +217,4 @@ Documenting non-goals:
 
 ---
 
-**See also**: [Threat Model](..-architecture-threat-model) | [Why Talos Wins](..-business-why-talos-wins)
+**See also**: [Threat Model](architecture-threat-model) | [Why Talos Wins](business-why-talos-wins)

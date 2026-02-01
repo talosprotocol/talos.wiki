@@ -196,4 +196,4 @@ audience: Business
 
 ---
 
-**See also**: [Why Talos Wins](..-business-why-talos-wins) | [Use Cases](..-features-integrations-mcp-cookbook) | [GTM Plan](..-business-gtm-plan)
+**See also**: [Why Talos Wins](business-why-talos-wins) | [Use Cases](features-integrations-mcp-cookbook) | [GTM Plan](business-gtm-plan)

@@ -202,7 +202,7 @@ To be clear about scope:
 | Sandbox | Not endpoint protection |
 | Privacy silver bullet | Transport-level privacy |
 
-See [Non-Goals](..-reference-non-goals) for full list.
+See [Non-Goals](reference-non-goals) for full list.
 
 ---
 
@@ -218,4 +218,4 @@ If you're building:
 
 ---
 
-**Start here**: [Talos in 60 Seconds](..-getting-started-talos-60-seconds) | [Quickstart](..-getting-started-quickstart) | [MCP Cookbook](..-features-integrations-mcp-cookbook)
+**Start here**: [Talos in 60 Seconds](getting-started-talos-60-seconds) | [Quickstart](getting-started-quickstart) | [MCP Cookbook](features-integrations-mcp-cookbook)
