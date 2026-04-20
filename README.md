@@ -36,6 +36,7 @@ Practical how-to guides for common tasks:
 
 - **[Deployment](guides-deployment)** - Production deployment guide
 - **[Development](guides-development)** - Local development setup
+- **[A2A v1 Rollout](guides-a2a-v1-rollout)** - Protocol migration plan and PR sequence
 - **[Production Hardening](guides-production-hardening)** - Production best practices
 - **[Hardening Guide](guides-hardening-guide)** - Security hardening
 - **[Runbook (Non-Technical)](guides-runbook-non-technical)** - Operations guide
@@ -46,6 +47,10 @@ Practical how-to guides for common tasks:
 System design and technical architecture:
 
 - **[Overview](architecture-overview)** - High-level architecture
+- **[Context Graph](architecture-context_graph)** - Source-derived component,
+  route, feature, and dependency map
+- **[Full-Scale Development Plan](architecture-fullscale_development_plan)** -
+  Current pending tasks and execution order
 - **[Simplified View](architecture-simplified)** - Architecture for beginners
 - **[Infrastructure](architecture-infrastructure)** - Infrastructure design
 - **[Wire Format](architecture-wire-format)** - Protocol wire format
@@ -136,11 +141,11 @@ Testing guides and documentation:
 
 ## Network Protocols
 
-- [Talos Overlays](file:---Users-nileshchakraborty-workspace-talos-docs-protocols-overlays): Secure mesh networking protocol.
+- [A2A Channels](features-messaging-a2a-channels): Standards-first agent-to-agent messaging and the Talos secure-channel extension.
 
 ## Configuration Reference
 
-- [Core Schemas](file:///Users/nileshchakraborty/workspace/talos/contracts/schemas/config/v1): JSON schemas for all configuration objects.
+- [Core Schemas](../contracts/schemas/config/v1): JSON schemas for configuration objects and policy surfaces.
 
 ## Reference
 

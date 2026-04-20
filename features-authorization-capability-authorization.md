@@ -183,7 +183,7 @@ See [MCP Cookbook](integrations-mcp-cookbook) for integration details.
 
 ## Related Pages
 
-- [Protocol Specification](PROTOCOL)
+- [Protocol Specification](architecture-wire-format)
 - [MCP Cookbook](integrations-mcp-cookbook)
 - [Threat Model](architecture-threat-model)
 - [Agent Capabilities](agent-capabilities)
